@@ -1,0 +1,4 @@
+pandas==3.0.1
+python-calamine==0.12.0
+matplotlib==3.11.2
+ipykernel==7.4.0
